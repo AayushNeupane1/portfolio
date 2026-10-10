@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software Engineering — Aayush Neupane</title>
+  <meta name="description"
+    content="Full-stack software engineering by Aayush Neupane: web platforms, APIs, databases, payments and service architecture across React, Node, Laravel and Django.">
+  <link rel="canonical" href="https://portfolio-one-green-89.vercel.app/software.html">
+  <meta property="og:title" content="Software Engineering — Aayush Neupane">
+  <meta property="og:description" content="Web platforms, APIs, databases, payments and service architecture.">
+  <meta name="theme-color" content="#111315">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="wordmark" href="index.html"><span class="tick">▹</span> AAYUSH NEUPANE</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="software.html" aria-current="page">Software</a></li>
+        <li><a href="ai-ml.html">AI / ML</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">
+          <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Page hero -->
+    <section class="page-hero container">
+      <p class="eyebrow">01 — Software Engineering</p>
+      <h1>Platforms built end to end, not just screens.</h1>
+      <p>Most of my work is full-stack: designing the data model, the API, and the interface together, then shipping
+        something people can actually book, pay, and manage through. Here's the work, with its real status and stack.</p>
+    </section>
+
+    <!-- Selected projects -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Selected projects</p>
+        <h2>Software projects</h2>
+      </div>
+      <div class="project-list">
+        <article class="project reveal" id="kalakriti">
+          <div class="project-media"><img src="images/kalakriti.png" alt="Kalakriti dance-academy platform screenshot"></div>
+          <div class="project-body">
+            <span class="status-pill" data-status="unknown">Status: to confirm</span>
+            <h3 class="project-title">Kalakriti</h3>
+            <p class="project-desc">A dance-academy and event-booking platform built as a microservices architecture
+              with an integrated rental-management system — browse classes, workshops and events, manage bookings,
+              rent equipment like ghungroo and costumes, and track orders, with a central admin dashboard.</p>
+            <div class="tag-row">
+              <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Microservices</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal" id="gharsewa">
+          <div class="project-media"><img src="images/GHARSEWA.png" alt="GharSewa home-services platform screenshot"></div>
+          <div class="project-body">
+            <span class="status-pill" data-status="unknown">Status: to confirm</span>
+            <h3 class="project-title">GharSewa</h3>
+            <p class="project-desc">A home-services booking platform connecting users with trusted professionals for
+              cleaning, repairs and maintenance, with real-time availability and payments via the Khalti API. Built as
+              team lead at the Apex Startup Center.</p>
+            <div class="tag-row">
+              <span class="tag">Laravel (PHP)</span><span class="tag">MySQL</span><span class="tag">Khalti API</span><span class="tag">Bootstrap</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal" id="queenbee">
+          <div class="project-media placeholder"><span>screenshot pending</span></div>
+          <div class="project-body">
+            <span class="status-pill" data-status="unknown">Status: to confirm</span>
+            <h3 class="project-title">Queen Bee</h3>
+            <p class="project-desc">A storefront for a plus-size women's clothing brand — product and offer listings,
+              information pages, and order placement.</p>
+            <div class="tag-row">
+              <span class="tag">React</span><span class="tag">Framer Motion</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal" id="amazon">
+          <div class="project-media"><img src="images/amazon.png" alt="Amazon front-end clone screenshot"></div>
+          <div class="project-body">
+            <span class="status-pill" data-status="learning">Learning build</span>
+            <h3 class="project-title">Amazon front-end clone</h3>
+            <p class="project-desc">A faithful re-creation of Amazon's UI in plain HTML, CSS and JavaScript — a
+              front-end fundamentals exercise rather than a product.</p>
+            <div class="tag-row">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note" style="margin-top:2rem">PriceJach has an ML component, so its full breakdown lives on the
+        <a href="ai-ml.html#pricejach">AI / ML page</a>.</p>
+    </section>
+
+    <!-- Case study: Kalakriti -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Case study</p>
+        <h2>Kalakriti — booking + rentals on a service-oriented backend</h2>
+      </div>
+      <div class="case-grid">
+        <div class="case-block">
+          <h4>Overview</h4>
+          <p>A platform for a dance academy: students and visitors browse classes, workshops and events and book them,
+            while also renting dance equipment and accessories. Administrators manage bookings, rentals, products,
+            users and enquiries from one dashboard.</p>
+        </div>
+        <div class="case-block">
+          <h4>Problem</h4>
+          <p>Two different workflows — class/event booking and equipment rental — needed to live in one product without
+            becoming a single tangled codebase, and non-technical admins needed one place to run all of it.</p>
+        </div>
+        <div class="case-block">
+          <h4>Architecture</h4>
+          <p>A React front end over a set of Node.js services split by responsibility (a microservices approach), backed
+            by PostgreSQL and containerised with Docker. Booking and rental are separate services with their own data.</p>
+        </div>
+        <div class="case-block">
+          <h4>Engineering decisions</h4>
+          <ul>
+            <li>Service split so booking and rentals can evolve and deploy independently.</li>
+            <li>PostgreSQL for the relational integrity that bookings and orders need.</li>
+            <li>Docker so the services run the same way in development and deployment.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note" style="margin-top:1.5rem">To finish honestly, this case study still needs: Aayush's specific
+        contribution vs. teammates', the live/repo link, and a real implementation challenge. Left out rather than invented.</p>
+    </section>
+
+    <!-- Case study: GharSewa -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Case study</p>
+        <h2>GharSewa — a bookings marketplace with real payments</h2>
+      </div>
+      <div class="case-grid">
+        <div class="case-block">
+          <h4>Overview</h4>
+          <p>A marketplace connecting people who need home services — cleaning, repairs, maintenance — with
+            professionals, including booking with real-time availability and online payment.</p>
+        </div>
+        <div class="case-block">
+          <h4>My role</h4>
+          <p>Team lead at the Apex Startup Center, leading a small team building the platform. (Exact split of
+            individual work to be confirmed before publishing.)</p>
+        </div>
+        <div class="case-block">
+          <h4>Architecture</h4>
+          <p>A Laravel (PHP) application over MySQL, with Bootstrap on the front end and the Khalti payment gateway
+            integrated for Nepal-local online payments.</p>
+        </div>
+        <div class="case-block">
+          <h4>Engineering decisions</h4>
+          <ul>
+            <li>Khalti chosen as a widely-used Nepali payment gateway, matching the target users.</li>
+            <li>Laravel for batteries-included auth, routing and data access on a small team.</li>
+            <li>Relational schema (MySQL) to model providers, bookings and payments cleanly.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical capabilities -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Capabilities</p>
+        <h2>Technical capabilities, tied to real work</h2>
+        <p>Grouped by area, each backed by a project rather than a percentage bar.</p>
+      </div>
+      <div class="cap-grid">
+        <div class="cap">
+          <h4><span class="node-dot"></span> Frontend</h4>
+          <div class="cap-items"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">Framer Motion</span><span class="tag">Bootstrap</span></div>
+          <p class="evidence">Evidence: <span>Kalakriti</span>, <span>Queen Bee</span>, <span>Amazon clone</span>.</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot"></span> Backend &amp; APIs</h4>
+          <div class="cap-items"><span class="tag">Node.js</span><span class="tag">Laravel (PHP)</span><span class="tag">Flask</span></div>
+          <p class="evidence">Evidence: <span>GharSewa</span> (Laravel + payments), <span>Kalakriti</span> (Node services), <span>PriceJach</span> (Flask).</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot"></span> Databases</h4>
+          <div class="cap-items"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span></div>
+          <p class="evidence">Evidence: <span>Kalakriti</span> (PostgreSQL), <span>GharSewa</span> (MySQL), <span>Queen Bee</span> (MongoDB).</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot"></span> Infrastructure</h4>
+          <div class="cap-items"><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">Khalti API</span></div>
+          <p class="evidence">Evidence: <span>Kalakriti</span> (Docker), <span>GharSewa</span> (Khalti integration).</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot"></span> Languages</h4>
+          <div class="cap-items"><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">PHP</span></div>
+          <p class="evidence">Evidence: across the projects above.</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot" style="background:var(--data)"></span> Learning / familiar</h4>
+          <div class="cap-items"><span class="tag">Django</span><span class="tag">AWS</span><span class="tag">Linux</span></div>
+          <p class="evidence">Listed honestly as areas in progress — not yet shown in a shipped project here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight container">
+      <div class="note" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;border-left-color:var(--accent)">
+        <span>Want the AI/ML side, or to get in touch?</span>
+        <span style="display:flex;gap:0.6rem;flex-wrap:wrap">
+          <a class="btn btn-ghost" href="ai-ml.html">AI / ML work <span class="arrow">→</span></a>
+          <a class="btn btn-primary" href="index.html#contact">Contact <span class="arrow">→</span></a>
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Aayush Neupane · Built with care, no templates.</p>
+      <div class="social">
+        <a href="https://github.com/AayushNeupane1" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/aayush-neupane-118548390/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/ayush.neupane.874606" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>

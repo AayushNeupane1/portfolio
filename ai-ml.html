@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI / ML Engineering — Aayush Neupane</title>
+  <meta name="description"
+    content="Applied AI and data science by Aayush Neupane: a data-science foundation in Python, a price-comparison project with an ML component, and hands-on LLM/agent experimentation — completed work kept separate from experiments.">
+  <link rel="canonical" href="https://portfolio-one-green-89.vercel.app/ai-ml.html">
+  <meta property="og:title" content="AI / ML Engineering — Aayush Neupane">
+  <meta property="og:description" content="Applied AI and data science, presented honestly: built work vs. experiments.">
+  <meta name="theme-color" content="#111315">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="wordmark" href="index.html"><span class="tick">▹</span> AAYUSH NEUPANE</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="ai-ml.html" aria-current="page">AI / ML</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">
+          <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero container">
+      <p class="eyebrow">02 — AI / ML Engineering</p>
+      <h1>Applied AI, shown honestly.</h1>
+      <p>I'd rather show a small amount of real AI/ML work with its limits than a wall of capability claims. This page
+        keeps a clear line between what's actually built, the foundations I work from, and what's still experimental.</p>
+    </section>
+
+    <section class="section section--tight container">
+      <div class="note">
+        <strong style="color:var(--text)">How to read this page.</strong> One project here has a genuine ML component
+        (PriceJach). The rest is a data-science foundation and hands-on experience — labelled as such, not dressed up
+        as shipped machine-learning systems.
+      </div>
+    </section>
+
+    <!-- Featured ML project: PriceJach -->
+    <section class="section container" id="pricejach">
+      <div class="section-head">
+        <p class="eyebrow">Featured — project with an ML component</p>
+        <h2>PriceJach — price comparison across e-commerce sources</h2>
+      </div>
+      <div class="project" style="border-top:none;padding-top:0">
+        <div class="project-media"><img src="images/pricejach.png" alt="PriceJach price-comparison interface"></div>
+        <div class="project-body">
+          <span class="status-pill" data-status="prototype">Prototype · ML role to verify</span>
+          <p class="project-desc">A tool that aggregates product prices from multiple e-commerce platforms to help users
+            find the best deal and spot price drops.</p>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">scikit-learn</span></div>
+        </div>
+      </div>
+
+      <div class="case-grid" style="margin-top:2rem">
+        <div class="case-block">
+          <h4>Problem definition</h4>
+          <p>Given the same product across several e-commerce sites, collect the listings and present the cheapest
+            option and any recent price drops in one place.</p>
+        </div>
+        <div class="case-block">
+          <h4>System architecture</h4>
+          <p>A Python/Flask application that gathers listing data from multiple sources and serves a comparison view.
+            scikit-learn is used in the data pipeline.</p>
+        </div>
+        <div class="case-block">
+          <h4>Execution flow</h4>
+          <p>Collect listings → normalise and match products across sources → compare prices and detect drops →
+            present the result to the user.</p>
+        </div>
+        <div class="case-block">
+          <h4>Honest limitations</h4>
+          <p>The original write-up credited "Naive Bayes" with text extraction and price tracking. Naive Bayes is a
+            classifier, not an extraction or tracking method — so the model's real job (e.g. categorising or matching
+            listings) needs to be confirmed before it's described as fact. No accuracy figures are claimed.</p>
+        </div>
+      </div>
+      <p class="note" style="margin-top:1.5rem">To publish this as a full case study it needs: the dataset and its
+        source, the exact prediction/classification task, the baseline, and the evaluation method. Flagged, not fabricated.</p>
+    </section>
+
+    <!-- Foundations -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Foundations</p>
+        <h2>Data science &amp; ML toolkit</h2>
+        <p>The groundwork I build on — part of my BCSIT concentration in data science and AI/ML, and used in PriceJach.</p>
+      </div>
+      <div class="cap-grid">
+        <div class="cap">
+          <h4><span class="node-dot" style="background:var(--data)"></span> Data handling</h4>
+          <div class="cap-items"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">pandas</span></div>
+          <p class="evidence">Preparation, cleaning and transformation of tabular data.</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot" style="background:var(--data)"></span> Analysis &amp; viz</h4>
+          <div class="cap-items"><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div>
+          <p class="evidence">Exploratory data analysis and communicating what the data shows.</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot" style="background:var(--data)"></span> Modelling</h4>
+          <div class="cap-items"><span class="tag">scikit-learn</span></div>
+          <p class="evidence">Baseline models and evaluation. Applied in <span>PriceJach</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas of focus -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Areas of focus</p>
+        <h2>Where I'm heading</h2>
+        <p>Target areas I'm actively building toward. Listed as directions, not as claims of completed systems.</p>
+      </div>
+      <div class="cap-grid">
+        <div class="cap">
+          <h4><span class="node-dot"></span> Agentic AI</h4>
+          <div class="cap-items"><span class="tag">Tool calling</span><span class="tag">Workflows</span><span class="tag">State</span><span class="tag">Guardrails</span></div>
+          <p class="evidence">Orchestration, context handling, permissions and failure handling for agents.</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot"></span> AI engineering</h4>
+          <div class="cap-items"><span class="tag">LLM apps</span><span class="tag">RAG</span><span class="tag">Structured output</span><span class="tag">Eval</span></div>
+          <p class="evidence">LLM application architecture, retrieval, prompt/context design, and reliability.</p>
+        </div>
+        <div class="cap">
+          <h4><span class="node-dot" style="background:var(--data)"></span> ML &amp; data science</h4>
+          <div class="cap-items"><span class="tag">EDA</span><span class="tag">Baselines</span><span class="tag">Features</span><span class="tag">Metrics</span></div>
+          <p class="evidence">From data prep through model selection, evaluation and error analysis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / experimentation -->
+    <section class="section container">
+      <div class="section-head">
+        <p class="eyebrow">Hands-on</p>
+        <h2>Applied experience &amp; experiments</h2>
+      </div>
+      <div class="exp">
+        <h4>"AI for All" — trainer, Rotary Club of Kasthamandap (Jun–Aug 2026)</h4>
+        <dl>
+          <dt>What</dt><dd>Volunteered as a trainer helping participants build their own personal AI assistants.</dd>
+          <dt>Tooling</dt><dd>Hands-on with assistant-building using Codex.</dd>
+          <dt>Takeaway</dt><dd>Teaching others to build assistants is the fastest way to find where LLM tools actually break for non-experts.</dd>
+        </dl>
+      </div>
+      <p class="note" style="margin-top:1.5rem">This section is intentionally short. As I document small, reproducible
+        experiments (question → implementation → result → what I learned → next step), they'll be added here with their
+        real outcomes — including the ones that didn't work.</p>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight container">
+      <div class="note" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;border-left-color:var(--accent)">
+        <span>Prefer the software side, or want to get in touch?</span>
+        <span style="display:flex;gap:0.6rem;flex-wrap:wrap">
+          <a class="btn btn-ghost" href="software.html">Software work <span class="arrow">→</span></a>
+          <a class="btn btn-primary" href="index.html#contact">Contact <span class="arrow">→</span></a>
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Aayush Neupane · Built with care, no templates.</p>
+      <div class="social">
+        <a href="https://github.com/AayushNeupane1" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/aayush-neupane-118548390/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/ayush.neupane.874606" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>
